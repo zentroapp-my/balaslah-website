@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalasLah AI — رد على واتساب مشروعك على مدار الساعة. RM45 شهريًا.</title>
+  <meta name="description" content="ذكاء اصطناعي يرد على عملائك في واتساب خلال ثوانٍ، ليلًا ونهارًا، وينبّه موظفيك عندما يحتاج العميل إلى شخص. جرّب 200 رد مجانًا.">
+  <link rel="canonical" href="https://www.balaslah.net/ar/">
+  <link rel="alternate" hreflang="ms" href="https://www.balaslah.net/">
+  <link rel="alternate" hreflang="en" href="https://www.balaslah.net/en/">
+  <link rel="alternate" hreflang="id" href="https://www.balaslah.net/id/">
+  <link rel="alternate" hreflang="ar" href="https://www.balaslah.net/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://www.balaslah.net/">
+  <meta name="theme-color" content="#151917">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BalasLah AI">
+  <meta property="og:title" content="رد على واتساب مشروعك على مدار الساعة — RM45 شهريًا">
+  <meta property="og:description" content="يجيب الذكاء الاصطناعي عن أسئلة العملاء خلال ثوانٍ وينبّه الموظفين عند الحاجة. جرّب 200 رد مجانًا.">
+  <meta property="og:url" content="https://www.balaslah.net/ar/">
+  <meta property="og:image" content="https://www.balaslah.net/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root{--ink:#151917;--muted:#59635b;--paper:#f7f8f4;--line:#dfe4dc;--lime:#c9f568;--lime-d:#a9dd3c;--wa:#dcf8c6;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px}
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    .wrap{width:min(1080px,100% - 32px);margin:0 auto}
+    /* header */
+    .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+    .logo img{width:118px;height:auto}
+    .top nav{display:flex;align-items:center;gap:18px;font-size:14px}
+    .top nav a{text-decoration:none;color:var(--muted)}
+    .top nav a:hover{color:var(--ink)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-lime{background:var(--lime);color:var(--ink)}
+    .btn-lime:hover{background:var(--lime-d)}
+    .btn-ghost{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.4)}
+    .btn-dark{background:var(--ink);color:var(--white)}
+    .btn-sm{padding:9px 16px;font-size:14px}
+    .btn-lg{padding:16px 26px;font-size:17px}
+    @media(max-width:640px){.top nav .hide-m{display:none}.logo img{width:100px}}
+    /* hero */
+    .hero{background:var(--ink);color:var(--white);padding:56px 0 64px;overflow:hidden}
+    .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+    .kicker{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:700;margin-bottom:16px}
+    .hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.04;letter-spacing:-.03em;margin-bottom:18px}
+    .hero h1 em{font-style:normal;color:var(--lime)}
+    .hero p.lead{font-size:18px;color:#cfd6cc;max-width:520px;margin-bottom:28px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+    .fine{font-size:13px;color:#9aa596}
+    @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.hero{padding:36px 0 48px}}
+    /* phone */
+    .phone{width:min(330px,100%);margin:0 auto;background:#0b0d0c;border-radius:34px;padding:10px;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px #2a302c}
+    .screen{background:#efeae2;border-radius:26px;overflow:hidden}
+    .wa-head{background:#075e54;color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px}
+    .wa-av{width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:13px}
+    .wa-head b{display:block;font-size:14px}.wa-head small{font-size:11px;opacity:.8}
+    .wa-body{padding:12px 10px 14px;display:flex;flex-direction:column;gap:6px;min-height:400px}
+    .msg{max-width:84%;padding:7px 9px 4px;border-radius:9px;font-size:13px;line-height:1.4;color:#111;box-shadow:0 1px 1px rgba(0,0,0,.08);opacity:0;transform:translateY(6px);animation:pop .35s forwards}
+    .msg time{display:block;text-align:right;font-size:10px;color:#667;margin-top:2px}
+    .in{align-self:flex-start;background:#fff}
+    .out{align-self:flex-end;background:var(--wa)}
+    .msg.photo{padding:4px}.msg.photo span{display:block;width:150px;height:96px;border-radius:6px;background:linear-gradient(135deg,#d9c3b0,#b89f8a);position:relative}
+    .msg.photo span:after{content:"📷 Gambar";position:absolute;left:8px;bottom:6px;font-size:11px;color:#fff}
+    .ai-tag{font-size:10px;font-weight:700;color:#3d7a12;display:block;margin-bottom:2px}
+    @keyframes pop{to{opacity:1;transform:none}}
+    .m1{animation-delay:.3s}.m2{animation-delay:1.3s}.m3{animation-delay:2.4s}.m4{animation-delay:3.4s}.m5{animation-delay:4.4s}.m6{animation-delay:5.4s}
+    .phone-cap{text-align:center;font-size:12px;color:#9aa596;margin-top:12px}
+    /* sections */
+    section{padding:72px 0}
+    .sec-head{max-width:680px;margin-bottom:36px}
+    .sec-head .kicker{color:#4f7d12}
+    h2{font-size:clamp(28px,3.8vw,42px);line-height:1.1;letter-spacing:-.02em;margin-bottom:12px}
+    .sec-head p{color:var(--muted);font-size:17px}
+    @media(max-width:640px){section{padding:52px 0}}
+    /* proof */
+    .proof{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
+    .stat{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px}
+    .stat b{display:block;font-size:40px;letter-spacing:-.03em;line-height:1}
+    .stat span{color:var(--muted);font-size:14px}
+    .proof-note{font-size:13px;color:var(--muted)}
+    @media(max-width:720px){.stats{grid-template-columns:1fr}}
+    /* story */
+    .story{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:var(--ink);color:#e9eee6;border-radius:28px;padding:36px}
+    .story .av{width:84px;height:84px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-size:30px;font-weight:800}
+    .story blockquote{font-size:19px;line-height:1.6}
+    .story blockquote p+p{margin-top:12px}
+    .story cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:var(--lime)}
+    @media(max-width:640px){.story{grid-template-columns:1fr;padding:26px}.story blockquote{font-size:17px}}
+    /* steps */
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+    .step{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px}
+    .step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lime);font-weight:800;margin-bottom:14px}
+    .step h3{font-size:18px;margin-bottom:6px}.step p{color:var(--muted);font-size:15px}
+    @media(max-width:760px){.steps{grid-template-columns:1fr}}
+    /* use cases */
+    .cases{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .case{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:20px}
+    .case .ic{font-size:26px;margin-bottom:8px}
+    .case h3{font-size:17px;margin-bottom:10px}
+    .case .q,.case .a{font-size:13px;padding:7px 9px;border-radius:9px;margin-bottom:6px}
+    .case .q{background:var(--paper)}.case .a{background:var(--wa)}
+    @media(max-width:900px){.cases{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.cases{grid-template-columns:1fr}}
+    /* compare + pricing */
+    .pricing{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
+    .cmp{border-radius:22px;padding:26px;border:1px solid var(--line)}
+    .cmp.staff{background:var(--paper)}
+    .cmp.us{background:var(--ink);color:var(--white);border-color:var(--ink)}
+    .cmp small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+    .cmp.us small{color:var(--lime)}
+    .cmp .price{font-size:44px;font-weight:800;letter-spacing:-.03em;margin:6px 0 2px}
+    .cmp .price span{font-size:16px;font-weight:400;opacity:.75}
+    .cmp ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px}
+    .cmp li:before{content:"✕ ";color:#b5483b;font-weight:700}
+    .cmp.us li:before{content:"✓ ";color:var(--lime)}
+    .cmp .btn{margin-top:22px;width:100%}
+    .yearly{font-size:14px;color:#cfd6cc;margin-top:4px}
+    .extras{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:14px;color:var(--muted)}
+    .extras div{background:var(--paper);border-radius:14px;padding:14px 16px}
+    .extras b{color:var(--ink)}
+    @media(max-width:760px){.compare,.extras{grid-template-columns:1fr}}
+    /* faq */
+    .faq{max-width:760px}
+    .faq details{background:var(--white);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+    .faq summary{cursor:pointer;padding:18px 20px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:after{content:"+";font-size:22px;line-height:1;color:var(--muted)}
+    .faq details[open] summary:after{content:"–"}
+    .faq details p{padding:0 20px 18px;color:var(--muted)}
+    /* final */
+    .final{background:var(--ink);color:var(--white);text-align:center}
+    .final h2{max-width:720px;margin:0 auto 12px}
+    .final p{color:#cfd6cc;margin-bottom:26px}
+    .final .cta-row{justify-content:center}
+    footer{padding:34px 0;font-size:13px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+    footer nav{display:flex;flex-wrap:wrap;gap:14px}
+    footer a{text-decoration:none}
+    .langs{display:flex;gap:2px;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px}
+    .langs a{padding:4px 8px;border-radius:999px;color:var(--muted);text-decoration:none}
+    .langs a[aria-current]{background:var(--ink);color:var(--white)}
+    @media(max-width:640px){.top .btn-sm{display:none}}@media(max-width:380px){.langs a{padding:4px 6px}}
+    /* sticky mobile CTA */
+    .m-cta{display:none}
+    @media(max-width:640px){.m-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}.m-cta .btn{flex:1;padding:14px 10px;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25)}footer{padding-bottom:90px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="../"><img src="../balaslah-lockup.webp" alt="BalasLah" width="528" height="166"></a>
+      <nav>
+        <div class="langs"><a href="../" hreflang="ms">BM</a><a href="../en/" hreflang="en">EN</a><a href="../id/" hreflang="id">ID</a><a href="../ar/" aria-current="page" hreflang="ar">عربي</a></div>
+        <a class="hide-m" href="#bukti">الدليل</a>
+        <a class="hide-m" href="#harga">الأسعار</a>
+        <a class="hide-m" href="#soalan">الأسئلة</a>
+        <a class="btn btn-dark btn-sm" href="https://app.balaslah.net/?signup=1">جرّب مجانًا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="kicker">ذكاء اصطناعي لواتساب المشاريع الصغيرة</span>
+          <h1>رد على واتساب عملائك <em>خلال ثوانٍ.</em> ليلًا ونهارًا.</h1>
+          <p class="lead">يجيب BalasLah عن أسئلة الأسعار والموقع والحجوزات نيابةً عنك على مدار الساعة. وعندما يحتاج العميل إلى شخص، يصل إشعار فوري إلى موظفيك. RM45 شهريًا فقط، أقل من أجر يوم واحد لموظف.</p>
+          <div class="cta-row">
+            <a class="btn btn-lime btn-lg" href="https://app.balaslah.net/?signup=1">جرّب مجانًا — 200 رد ↗</a>
+            <a class="btn btn-ghost btn-lg" href="https://wa.me/60176259389?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20BalasLah" target="_blank" rel="noopener">💬 تحدّث مع مساعدنا الذكي</a>
+          </div>
+          <p class="fine">بلا رسوم تلقائية · إعداد بنفسك خلال دقائق · إلغاء في أي وقت</p>
+        </div>
+        <div>
+          <div class="phone" dir="ltr" role="img" aria-label="مثال محادثة حقيقية من Zul AI، مساعد واتساب في Klinik Afifi">
+            <div class="screen">
+              <div class="wa-head"><div class="wa-av">ZA</div><div><b>Klinik Afifi</b><small>dijawab oleh Zul AI · BalasLah</small></div></div>
+              <div class="wa-body">
+                <div class="msg in m1">Hai, saya nak tanya pasal buang benjolan<time>2:53 PTG</time></div>
+                <div class="msg out m2"><span class="ai-tag">AI · 4 saat kemudian</span>Hai 😊 Untuk buang benjolan di Putatan, rawatan bermula RM350 dan harga akhir selepas pemeriksaan doktor. Benjolan tu di bahagian mana, dan dah berapa lama?<time>2:53 PTG ✓✓</time></div>
+                <div class="msg in photo m3"><span></span><time>2:54 PTG</time></div>
+                <div class="msg out m4"><span class="ai-tag">AI</span>Boleh tengok gambar tu 😊 Doktor perlu periksa dulu untuk sahkan jenisnya. Boleh buat temujanji di cawangan Putatan, Putra Square 2.<time>2:54 PTG ✓✓</time></div>
+                <div class="msg in m5">1 tahun<time>2:54 PTG</time></div>
+                <div class="msg out m6"><span class="ai-tag">AI</span>Faham, dah setahun. Nak saya bantu buat temujanji di Putatan untuk doktor periksa dulu?<time>2:54 PTG ✓✓</time></div>
+              </div>
+            </div>
+          </div>
+          <p class="phone-cap">محادثة حقيقية من Klinik Afifi باللغة الملايوية، 7 ديسمبر 2026 · اسم العميل مخفي</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" id="bukti">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">ليس عرضًا تجريبيًا. يُستخدم كل يوم.</span>
+          <h2>تستخدم Klinik Afifi تطبيق BalasLah للرد على المرضى.</h2>
+          <p>عيادة عائلية لها 4 فروع في صباح بماليزيا. يرد مساعدها الذكي «Zul AI» على استفسارات إعلانات فيسبوك وتيك توك ليلًا ونهارًا.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>50+</b><span>محادثة عملاء أُجيب عنها في يوم واحد</span></div>
+          <div class="stat"><b>~4 ثوانٍ</b><span>لإرسال أول رد</span></div>
+          <div class="stat"><b>11 مساءً</b><span>ما زال العملاء يتلقون الرد بعد مغادرة الموظفين</span></div>
+        </div>
+        <p class="proof-note">الأرقام من صندوق BalasLah لدى Klinik Afifi بتاريخ 7 ديسمبر 2026.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="story">
+          <div class="av">DA</div>
+          <blockquote>
+            <p>«أنا طبيب وأدير عيادة. كلما شغّلنا إعلانًا امتلأ واتساب بالرسائل. كان الموظفون منشغلين بالمرضى أمامهم، فتتأخر الردود ويذهب العملاء إلى غيرنا.</p>
+            <p>فبنيت BalasLah لعيادتي أولًا. وبعد أن رأيت النتائج، فتحته لمشاريع صغيرة أخرى تواجه المشكلة نفسها.»</p>
+            <cite>— د. عفيفي، مؤسس BalasLah · Klinik Afifi، صباح</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">ابدأ في 3 خطوات</span>
+          <h2>لا تحتاج إلى خبرة تقنية.</h2>
+          <p>إذا كنت تستخدم واتساب، فيمكنك استخدام BalasLah.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>اربط واتساب</h3><p>امسح رمز QR برقم واتساب مشروعك، تمامًا كما تفتح واتساب ويب.</p></div>
+          <div class="step"><h3>يسأل Coach Azrie وأنت تجيب</h3><p>يسأل Coach Azrie عن أسعارك وموقعك وساعات العمل، ثم يحوّل إجاباتك إلى تعليمات للمساعد. مجانًا. أو أعدّه بحسابك في Claude.</p></div>
+          <div class="step"><h3>يبدأ المساعد بالرد</h3><p>يتلقى العملاء الرد خلال ثوانٍ، وعندما لا يكون المساعد متأكدًا يُبلَّغ الموظفون لمتابعة المحادثة.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">مناسب لمشروعك</span>
+          <h2>نفس الأسئلة كل يوم؟ دع المساعد الذكي يجيب.</h2>
+          <p>أمثلة على المحادثات. يجيب المساعد وفق معلومات مشروعك.</p>
+        </div>
+        <div class="cases">
+          <div class="case"><div class="ic">🏥</div><h3>عيادة</h3><div class="q">هل يمكنني حجز موعد غدًا؟</div><div class="a">بالتأكيد 😊 أي فرع وأي وقت يناسبك؟ سأبلغ الموظفين للتأكيد.</div></div>
+          <div class="case"><div class="ic">🏡</div><h3>بيت ضيافة</h3><div class="q">هل يوجد مكان متاح يوم 20؟</div><div class="a">لكم شخصًا؟ سأتحقق وأطلب من المضيف التأكيد.</div></div>
+          <div class="case"><div class="ic">🍜</div><h3>مطعم</h3><div class="q">متى تفتحون؟ هل يوجد توصيل؟</div><div class="a">نفتح من 7 صباحًا حتى 10 مساءً، والتوصيل عبر Grab وFoodpanda.</div></div>
+          <div class="case"><div class="ic">🛍️</div><h3>متجر إلكتروني</h3><div class="q">هل المقاس M متوفر؟</div><div class="a">سأطلب من الموظفين التحقق من المخزون الآن. لحظة من فضلك 😊</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="harga">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">الأسعار</span>
+          <h2>أرخص من أجر يوم عمل.</h2>
+          <p>خطة واحدة. بلا رسوم خفية.</p>
+        </div>
+        <div class="compare">
+          <div class="cmp staff">
+            <small>توظيف موظف إضافي</small>
+            <div class="price">RM1,700<span> / شهريًا</span></div>
+            <p style="color:var(--muted);font-size:14px">الحد الأدنى للأجور في ماليزيا، دون احتساب الاشتراكات</p>
+            <ul><li>يعمل 8 ساعات يوميًا فقط</li><li>إجازات ومرض واستقالات</li><li>يحتاج إلى تدريب من البداية</li></ul>
+          </div>
+          <div class="cmp us">
+            <small>BalasLah AI · الخطة الأساسية</small>
+            <div class="price">RM45<span> / شهريًا</span></div>
+            <p class="yearly">أو RM450 سنويًا (وفّر RM90)</p>
+            <ul><li>يرد على مدار الساعة طوال أيام الأسبوع</li><li>1,000 رد بالذكاء الاصطناعي شهريًا</li><li>رقم واتساب واحد</li><li>تنبيه الموظفين عندما يحتاج العميل إلى شخص</li><li>متابعة تلقائية مع العملاء</li><li>مساعدة مجانية في الإعداد من Coach Azrie</li></ul>
+            <a class="btn btn-lime btn-lg" href="https://app.balaslah.net/?signup=1">جرّب مجانًا — 200 رد ↗</a>
+          </div>
+        </div>
+        <div class="extras">
+          <div><b>ردود إضافية:</b> RM10 لكل 1,000 رد، وينتقل الرصيد غير المستخدم إلى الشهر التالي.</div>
+          <div><b>الخطة الاحترافية (3 أرقام):</b> قريبًا. يحصل أول 100 عميل على وصول مبكر بسعر خاص.</div>
+          <div><b>الدفع:</b> بطاقة أو FPX عبر Curlec. بلا عقد، ويمكنك الإلغاء في أي وقت.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="soalan">
+      <div class="wrap">
+        <div class="sec-head"><span class="kicker">الأسئلة الشائعة</span><h2>ما يسأل عنه الناس كثيرًا.</h2></div>
+        <div class="faq">
+          <details><summary>هل يمكن أن يُحظر رقم واتساب الخاص بي؟</summary><p>يتصل BalasLah بواتساب بالطريقة التي يعمل بها واتساب ويب، وليس عبر واجهة Meta الرسمية. لا يوجد نظام كهذا يضمن الأمان بنسبة 100%، لذلك نخبرك بصراحة. ولتقليل المخاطر، لا يرد BalasLah إلا على الرسائل التي يبدأها العملاء، ويرد بعد مهلة قصيرة كالإنسان، ولا يحتوي إطلاقًا على ميزة الإرسال الجماعي. وتستخدم Klinik Afifi رقمها الرئيسي معه يوميًا.</p></details>
+          <details><summary>ماذا لو أخطأ المساعد في الرد؟</summary><p>لا يجيب المساعد إلا من معلومات مشروعك التي تقدّمها. وعندما لا يكون متأكدًا أو يحتاج العميل إلى مساعدة خاصة، ينبّه BalasLah موظفيك لمتابعة المحادثة. ويمكنك قراءة كل المحادثات وتصحيح المعلومات في أي وقت.</p></details>
+          <details><summary>هل الإعداد صعب؟</summary><p>لا. امسح رمز QR لربط واتساب، ثم أجب عن أسئلة Coach Azrie حول مشروعك. تنتهي معظم المشاريع خلال دقائق، وإذا واجهت صعوبة فراسلنا على واتساب.</p></details>
+          <details><summary>هل ما زال بإمكاني الرد بنفسي؟</summary><p>نعم. يمكنك أنت وموظفوك الرد كالمعتاد، والمساعد يضمن فقط ألا ينتظر أي عميل طويلًا.</p></details>
+          <details><summary>ما هي الـ200 رد المجانية؟</summary><p>تبدأ التجربة بعد التحقق من رقم واتساب وتنتهي بعد إرسال 200 رد بالذكاء الاصطناعي. تجربة واحدة لكل رقم، ولا تتحول تلقائيًا إلى اشتراك مدفوع.</p></details>
+          <details><summary>ماذا لو لم تكفِ 1,000 رد شهريًا؟</summary><p>أضف RM10 لكل 1,000 رد إضافي، وينتقل غير المستخدم إلى الشهر التالي.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <h2>الليلة، من سيرد على واتساب مشروعك؟</h2>
+        <p>جرّب مجانًا مع 200 رد. بلا رسوم تلقائية.</p>
+        <div class="cta-row">
+          <a class="btn btn-lime btn-lg" href="https://app.balaslah.net/?signup=1">جرّب مجانًا ↗</a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/60176259389?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20BalasLah" target="_blank" rel="noopener">💬 اسألنا على واتساب</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 BalasLah AI · Zentro AI Solution · Sabah, Malaysia</span>
+      <nav><a href="../about.html?lang=ar">من نحن</a><a href="../contact.html?lang=ar">اتصل بنا</a><a href="../pricing.html?lang=ar">الأسعار</a><a href="../terms.html?lang=ar">الشروط</a><a href="../privacy.html?lang=ar">الخصوصية</a><a href="../refunds.html?lang=ar">الاسترداد</a></nav>
+    </div>
+  </footer>
+
+  <div class="m-cta">
+    <a class="btn btn-lime" href="https://app.balaslah.net/?signup=1">جرّب مجانًا</a>
+    <a class="btn btn-dark" href="https://wa.me/60176259389?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20BalasLah" target="_blank" rel="noopener">💬 تحدّث</a>
+  </div>
+</body>
+</html>
