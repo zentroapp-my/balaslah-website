@@ -6,6 +6,11 @@
   <title>BalasLah AI — WhatsApp bisnes dijawab 24 jam. RM45 sebulan.</title>
   <meta name="description" content="AI yang jawab WhatsApp pelanggan anda dalam beberapa saat, siang dan malam. Staf dimaklumkan bila pelanggan perlukan manusia. Cuba percuma 200 balasan.">
   <link rel="canonical" href="https://www.balaslah.net/">
+  <link rel="alternate" hreflang="ms" href="https://www.balaslah.net/">
+  <link rel="alternate" hreflang="en" href="https://www.balaslah.net/en/">
+  <link rel="alternate" hreflang="id" href="https://www.balaslah.net/id/">
+  <link rel="alternate" hreflang="ar" href="https://www.balaslah.net/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://www.balaslah.net/">
   <meta name="theme-color" content="#151917">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
@@ -142,18 +147,21 @@
     footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
     footer nav{display:flex;flex-wrap:wrap;gap:14px}
     footer a{text-decoration:none}
-    .preview-bar{background:#ffe08a;color:#3b2f00;font-size:13px;text-align:center;padding:8px 12px}
+    .langs{display:flex;gap:2px;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px}
+    .langs a{padding:4px 8px;border-radius:999px;color:var(--muted);text-decoration:none}
+    .langs a[aria-current]{background:var(--ink);color:var(--white)}
+    @media(max-width:640px){.top .btn-sm{display:none}}@media(max-width:380px){.langs a{padding:4px 6px}}
     /* sticky mobile CTA */
     .m-cta{display:none}
     @media(max-width:640px){.m-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}.m-cta .btn{flex:1;padding:14px 10px;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25)}footer{padding-bottom:90px}}
   </style>
 </head>
 <body>
-  <div class="preview-bar">PREVIEW — belum live. Versi Bahasa Melayu sahaja untuk semakan.</div>
   <header class="top">
     <div class="wrap">
       <a class="logo" href="./"><img src="./balaslah-lockup.webp" alt="BalasLah" width="528" height="166"></a>
       <nav>
+        <div class="langs"><a href="./" aria-current="page" hreflang="ms">BM</a><a href="./en/" hreflang="en">EN</a><a href="./id/" hreflang="id">ID</a><a href="./ar/" hreflang="ar">عربي</a></div>
         <a class="hide-m" href="#bukti">Bukti</a>
         <a class="hide-m" href="#harga">Harga</a>
         <a class="hide-m" href="#soalan">Soalan</a>
@@ -313,7 +321,7 @@
   <footer>
     <div class="wrap">
       <span>© 2026 BalasLah AI · Zentro AI Solution · Sabah, Malaysia</span>
-      <nav><a href="./about.html">Tentang Kami</a><a href="./contact.html">Hubungi Kami</a><a href="./pricing.html">Harga</a><a href="./terms.html">Terma</a><a href="./privacy.html">Privasi</a><a href="./refunds.html">Bayaran Balik</a></nav>
+      <nav><a href="./about.html?lang=ms">Tentang Kami</a><a href="./contact.html?lang=ms">Hubungi Kami</a><a href="./pricing.html?lang=ms">Harga</a><a href="./terms.html?lang=ms">Terma</a><a href="./privacy.html?lang=ms">Privasi</a><a href="./refunds.html?lang=ms">Bayaran Balik</a></nav>
     </div>
   </footer>
 
