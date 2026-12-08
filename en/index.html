@@ -111,6 +111,14 @@
     .case .q{background:var(--paper)}.case .a{background:var(--wa)}
     @media(max-width:900px){.cases{grid-template-columns:1fr 1fr}}
     @media(max-width:520px){.cases{grid-template-columns:1fr}}
+    .scens{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .scen{background:#efeae2;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+    .scen-head{background:#075e54;color:#fff;padding:12px 16px;display:flex;gap:10px;align-items:center}
+    .scen-head .ic{font-size:24px}.scen-head b{display:block;font-size:15px}.scen-head small{font-size:11px;opacity:.85}
+    .scen-body{padding:14px 12px;display:flex;flex-direction:column;gap:7px}
+    .msg.still{opacity:1;transform:none;animation:none;padding-bottom:7px}
+    .notif{align-self:center;background:#fff8d6;color:#5a4a00;font-size:12px;padding:6px 10px;border-radius:8px;margin-top:4px;text-align:center}
+    @media(max-width:760px){.scens{grid-template-columns:1fr}}
     /* compare + pricing */
     .pricing{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
@@ -250,15 +258,10 @@
       <div class="wrap">
         <div class="sec-head">
           <span class="kicker">Made for your business</span>
-          <h2>Same questions every day? Let the AI answer.</h2>
-          <p>Example conversations. The AI answers using your own business information.</p>
+          <h2>Picture BalasLah in your business.</h2>
+          <p>Two example chats for a homestay and a cake shop. Prices and details come from your own business settings.</p>
         </div>
-        <div class="cases">
-          <div class="case"><div class="ic">🏥</div><h3>Clinic</h3><div class="q">Can I book an appointment tomorrow?</div><div class="a">Sure 😊 Which branch and what time suits you? I’ll let our staff confirm.</div></div>
-          <div class="case"><div class="ic">🏡</div><h3>Homestay</h3><div class="q">Any rooms free on the 20th?</div><div class="a">For how many people? I’ll check and ask the host to confirm.</div></div>
-          <div class="case"><div class="ic">🍜</div><h3>Restaurant</h3><div class="q">What time do you open? Do you deliver?</div><div class="a">Open 7 am–10 pm. Delivery via Grab and Foodpanda.</div></div>
-          <div class="case"><div class="ic">🛍️</div><h3>Online shop</h3><div class="q">Is size M still available?</div><div class="a">I’ll ask our staff to check stock now. One moment 😊</div></div>
-        </div>
+        <div class="scens"><div class="scen"><div class="scen-head"><span class="ic">🏡</span><div><b>Homestay</b><small>Illustrative example · not a real customer</small></div></div><div class="scen-body"><div class="msg in still">Hi, any vacancy on 24–25 Dec? We’re 8 people.</div><div class="msg out still"><span class="ai-tag">AI</span>Hi 😊 Our whole house fits 10 people, RM350 a night. For 24–25 Dec, I’ll ask the host to confirm availability first.</div><div class="msg in still">Is there a pool? Can we BBQ?</div><div class="msg out still"><span class="ai-tag">AI</span>There’s a small kids’ pool and a BBQ area behind the house. Charcoal isn’t provided.</div><div class="notif">🔔 Staff notified: booking 24–25 Dec, 8 people</div></div></div><div class="scen"><div class="scen-head"><span class="ic">🎂</span><div><b>Cake shop</b><small>Illustrative example · not a real customer</small></div></div><div class="scen-body"><div class="msg in still">I’d like a 1kg birthday cake, unicorn theme. Can I pick it up Saturday?</div><div class="msg out still"><span class="ai-tag">AI</span>Sure 😊 A 1kg cake starts at RM85, plus RM20 for unicorn decoration. Orders need at least 3 days’ notice. What name should we write on it?</div><div class="msg in still">“Happy Birthday Aisyah”, please. How do I pay?</div><div class="msg out still"><span class="ai-tag">AI</span>A 50% deposit first, balance on pickup. I’ll ask our staff to send payment details and confirm your order.</div><div class="notif">🔔 Staff notified: 1kg unicorn cake, pickup Saturday</div></div></div></div>
       </div>
     </section>
 

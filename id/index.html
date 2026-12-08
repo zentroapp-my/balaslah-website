@@ -111,6 +111,14 @@
     .case .q{background:var(--paper)}.case .a{background:var(--wa)}
     @media(max-width:900px){.cases{grid-template-columns:1fr 1fr}}
     @media(max-width:520px){.cases{grid-template-columns:1fr}}
+    .scens{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .scen{background:#efeae2;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+    .scen-head{background:#075e54;color:#fff;padding:12px 16px;display:flex;gap:10px;align-items:center}
+    .scen-head .ic{font-size:24px}.scen-head b{display:block;font-size:15px}.scen-head small{font-size:11px;opacity:.85}
+    .scen-body{padding:14px 12px;display:flex;flex-direction:column;gap:7px}
+    .msg.still{opacity:1;transform:none;animation:none;padding-bottom:7px}
+    .notif{align-self:center;background:#fff8d6;color:#5a4a00;font-size:12px;padding:6px 10px;border-radius:8px;margin-top:4px;text-align:center}
+    @media(max-width:760px){.scens{grid-template-columns:1fr}}
     /* compare + pricing */
     .pricing{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
@@ -250,15 +258,10 @@
       <div class="wrap">
         <div class="sec-head">
           <span class="kicker">Cocok untuk bisnis Anda</span>
-          <h2>Pertanyaan yang sama setiap hari? Biar AI yang jawab.</h2>
-          <p>Contoh percakapan. AI menjawab sesuai informasi bisnis Anda sendiri.</p>
+          <h2>Bayangkan BalasLah di bisnis Anda.</h2>
+          <p>Dua contoh percakapan untuk homestay dan toko kue. Harga dan informasi mengikuti pengaturan bisnis Anda sendiri.</p>
         </div>
-        <div class="cases">
-          <div class="case"><div class="ic">🏥</div><h3>Klinik</h3><div class="q">Bisa buat janji besok?</div><div class="a">Bisa 😊 Cabang mana dan jam berapa yang cocok? Saya beri tahu staf untuk konfirmasi.</div></div>
-          <div class="case"><div class="ic">🏡</div><h3>Homestay</h3><div class="q">Ada kamar kosong tanggal 20?</div><div class="a">Untuk berapa orang? Saya cek dan minta pemilik untuk konfirmasi.</div></div>
-          <div class="case"><div class="ic">🍜</div><h3>Rumah makan</h3><div class="q">Buka jam berapa? Ada delivery?</div><div class="a">Buka jam 07.00–22.00. Delivery lewat GrabFood dan GoFood.</div></div>
-          <div class="case"><div class="ic">🛍️</div><h3>Toko online</h3><div class="q">Ukuran M masih ada?</div><div class="a">Saya minta staf cek stok sekarang. Sebentar ya 😊</div></div>
-        </div>
+        <div class="scens"><div class="scen"><div class="scen-head"><span class="ic">🏡</span><div><b>Homestay</b><small>Contoh ilustrasi · bukan pelanggan asli</small></div></div><div class="scen-body"><div class="msg in still">Halo, ada kosong 24–25 Des? Kami 8 orang.</div><div class="msg out still"><span class="ai-tag">AI</span>Halo 😊 Rumah utuh kami muat 10 orang, Rp750.000 per malam. Untuk 24–25 Des, saya minta pemilik konfirmasi ketersediaan dulu ya.</div><div class="msg in still">Ada kolam? Boleh BBQ?</div><div class="msg out still"><span class="ai-tag">AI</span>Ada kolam kecil untuk anak-anak dan tempat BBQ di belakang rumah. Arang tidak disediakan ya.</div><div class="notif">🔔 Staf diberi tahu: pesanan 24–25 Des, 8 orang</div></div></div><div class="scen"><div class="scen-head"><span class="ic">🎂</span><div><b>Toko kue</b><small>Contoh ilustrasi · bukan pelanggan asli</small></div></div><div class="scen-body"><div class="msg in still">Mau pesan kue ulang tahun 1kg, tema unicorn. Bisa ambil Sabtu?</div><div class="msg out still"><span class="ai-tag">AI</span>Bisa 😊 Kue 1kg mulai Rp250.000, hiasan unicorn tambah Rp60.000. Pesanan minimal 3 hari sebelumnya. Mau tulis nama apa di atas kue?</div><div class="msg in still">Tulis “Happy Birthday Aisyah”. Bayarnya bagaimana?</div><div class="msg out still"><span class="ai-tag">AI</span>DP 50% dulu, sisanya saat ambil. Saya minta staf kirim detail pembayaran dan konfirmasi pesanan ya.</div><div class="notif">🔔 Staf diberi tahu: pesanan kue 1kg unicorn, ambil Sabtu</div></div></div></div>
       </div>
     </section>
 
