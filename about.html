@@ -20,6 +20,26 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Tentang BalasLah · BalasLah AI</title>
   <script>try{const q=new URLSearchParams(location.search).get('lang');const saved=localStorage.getItem('balaslah-language-v1');const supported=['ms','en','id','ar'];const browser=(navigator.language||'').toLowerCase();const locale=supported.includes(q)?q:supported.includes(saved)?saved:browser.startsWith('ar')?'ar':browser.startsWith('id')?'id':browser.startsWith('en')?'en':'ms';document.documentElement.dataset.lang=locale;document.documentElement.lang=locale;document.documentElement.dir=locale==='ar'?'rtl':'ltr';}catch{}</script>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1744847547167664');
+  fbq('track', 'PageView');
+  document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+    if(h.indexOf('app.balaslah.net')>-1&&h.indexOf('signup')>-1){fbq('track','Lead',{content_name:'Cuba percuma'});}
+    else if(h.indexOf('wa.me/')>-1){fbq('track','Contact',{content_name:'WhatsApp'});}});
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1744847547167664&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
   <header class="container site-header"><a class="logo" href="./" aria-label="BalasLah"><img src="./balaslah-lockup.webp" alt="BalasLah" width="528" height="166"></a><nav class="site-nav"><a href="./" data-label="home">Laman utama</a><a href="./pricing.html" data-label="pricing">Harga</a><a href="https://app.balaslah.net/?signup=1" data-label="account">Cuba percuma ↗</a></nav><label><span style="position:absolute;clip:rect(0,0,0,0)" data-label="language">Bahasa</span><select id="language-select" class="language-select" aria-label="Language"><option value="ms">Melayu</option><option value="en">English</option><option value="id">Indonesia</option><option value="ar">العربية</option></select></label></header>

@@ -165,6 +165,26 @@
     .m-cta{display:none}
     @media(max-width:640px){.m-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}.m-cta .btn{flex:1;padding:14px 10px;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25)}footer{padding-bottom:90px}}
   </style>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1744847547167664');
+  fbq('track', 'PageView');
+  document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+    if(h.indexOf('app.balaslah.net')>-1&&h.indexOf('signup')>-1){fbq('track','Lead',{content_name:'Cuba percuma'});}
+    else if(h.indexOf('wa.me/')>-1){fbq('track','Contact',{content_name:'WhatsApp'});}});
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1744847547167664&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
   <header class="top">
