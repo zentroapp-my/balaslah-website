@@ -1,0 +1,84 @@
+{
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/delivery",
+      "destination": "/delivery.html",
+      "permanent": true
+    },
+    {
+      "source": "/payments",
+      "destination": "/payments.html",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/refunds",
+      "destination": "/refunds.html",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/delivery/",
+      "destination": "/delivery.html",
+      "permanent": true
+    },
+    {
+      "source": "/payments/",
+      "destination": "/payments.html",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/refunds/",
+      "destination": "/refunds.html",
+      "permanent": true
+    },
+    {
+      "source": "/terms/",
+      "destination": "/terms.html",
+      "permanent": true
+    }
+  ]
+}
